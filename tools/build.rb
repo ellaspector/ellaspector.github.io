@@ -199,3 +199,6 @@ end
 
 # Tell GitHub Pages to serve the files as they are (no Jekyll processing).
 File.write(File.join(SITE, '.nojekyll'), '')
+
+# The custom domain GitHub Pages serves this site at.
+File.write(File.join(SITE, 'CNAME'), "www.ellaspector.com\n")
