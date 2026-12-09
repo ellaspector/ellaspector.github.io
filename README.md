@@ -27,17 +27,27 @@ Then open http://localhost:8080.
 
 ## How it is published (GitHub Pages, free, no badge)
 
-This whole project folder is a GitHub repository named `<your-username>.github.io`. Every time you push changes, `.github/workflows/pages.yml` publishes the `site` folder automatically. Naming the repository `<your-username>.github.io` makes the site live at the address root, so links like `/about` work before the domain is connected.
+The project is the GitHub repository `ellaspector/ellaspector.github.io` and is live at https://ellaspector.github.io.
 
-GitHub Pages can't do server redirects, so the old Wix addresses `/contact`, `/downright-lie` and `/home` are small pages that forward visitors instantly (made by `tools/build.rb`).
+- The `main` branch holds everything: the source, the tools and the site.
+- The `gh-pages` branch holds only the contents of `site/`. GitHub publishes that branch automatically.
+- GitHub Pages can't do server redirects, so the old Wix addresses `/contact`, `/downright-lie` and `/home` are small pages that forward visitors instantly (made by `tools/build.rb`).
 
-To publish a change: edit, run `ruby tools/build.rb`, then in **GitHub Desktop** write a short summary, click **Commit to main**, then **Push origin**. The site updates within a minute or two.
+To publish a change:
+
+```bash
+ruby tools/build.rb
+git add -A && git commit -m "Describe the change"
+sh tools/publish.sh
+```
+
+The site updates within a minute or two. `tools/bin/gh` is GitHub's official command-line tool, already logged in as ellaspector; it isn't uploaded to GitHub.
 
 ## Connect the domain (only after you're happy with the GitHub copy)
 
 1. On GitHub: repository **Settings → Pages → Custom domain** → `www.ellaspector.com` → Save.
 2. At the company that holds ellaspector.com (check Wix **Settings → Domains**; if Wix holds it you can keep it there and only change DNS, or transfer it out):
-   - `www` → **CNAME** record pointing to `<your-username>.github.io`
+   - `www` → **CNAME** record pointing to `ellaspector.github.io`
    - `@` (the bare domain) → four **A** records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
 3. When GitHub shows the domain as verified, tick **Enforce HTTPS**.
 4. **Then** cancel the Wix premium plan. Move any Wix email or other Wix services first.
