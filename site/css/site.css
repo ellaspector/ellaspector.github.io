@@ -1,0 +1,240 @@
+/* ellaspector.com — static rebuild of the original Wix layout.
+   Desktop: every page is a 980px canvas with items placed exactly where Wix placed them.
+   Phones (< 760px): the same items stacked in reading order. */
+
+:root {
+  --bg: #f3f3f3;
+  --ink: #000;
+  --muted: #b9b9b9;
+  --accent: #0c4426;      /* "BACK TO TOP" green */
+  --field: #717070;       /* contact form borders / button */
+  --light: Helvetica, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--light);
+  font-weight: 300;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: inherit; }
+img { display: block; }
+
+.skip {
+  position: absolute; left: -9999px; top: 0;
+  background: #fff; padding: 8px 12px; z-index: 100;
+}
+.skip:focus { left: 8px; top: 8px; }
+
+/* ---------- Header ---------- */
+
+.site-header { height: 138px; position: relative; z-index: 20; }
+
+.site-header .inner {
+  position: relative;
+  max-width: 1250px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.logo {
+  position: absolute;
+  left: 20px; top: 70px;
+  margin: 0;
+  font-family: var(--light);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 33px;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
+.nav { position: absolute; right: 20px; top: 86px; }
+
+.nav > ul { display: flex; margin: 0; padding: 0; list-style: none; }
+
+.nav > ul > li { position: relative; text-align: center; }
+
+.nav a, .nav button {
+  display: block;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 19px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color .2s;
+}
+
+/* Item widths copied from the Wix menu (text centred in each). */
+.nav > ul > li > a, .nav > ul > li > button { width: 100%; text-align: center; }
+.nav > ul > li:nth-child(1) { width: 87px; }
+.nav > ul > li:nth-child(2) { width: 199px; }
+.nav > ul > li:nth-child(3) { width: 137px; }
+.nav > ul > li:nth-child(4) { width: 87px; }
+.nav > ul > li:nth-child(5) { width: 99px; }
+
+.nav a:hover, .nav button:hover,
+.nav a[aria-current="page"] { color: var(--muted); }
+
+.submenu {
+  position: absolute;
+  left: 0; right: 0; top: 19px;
+  padding-top: 4px;
+  margin: 0;
+  padding-bottom: 4px;
+  padding-left: 0;
+  padding-right: 0;
+  list-style: none;
+  background: var(--bg);
+  display: none;
+}
+
+.submenu a { line-height: 31px; }
+
+.nav li.open > .submenu,
+.nav li.has-sub:hover > .submenu,
+.nav li.has-sub:focus-within > .submenu { display: block; }
+
+.menu-toggle { display: none; }
+.nav .nav-close { display: none; }
+
+/* ---------- Page canvas (desktop) ---------- */
+
+.canvas {
+  position: relative;
+  width: 980px;
+  margin: 0 auto;
+}
+
+.canvas > .el { position: absolute; margin: 0; }
+
+.el.img img, .el.img video { width: 100%; height: 100%; object-fit: cover; }
+
+.el.embed iframe, .el.embed video {
+  display: block;
+  width: 100%; height: 100%;
+  border: 0;
+  background: #000;
+}
+
+.rt p, .rt h2 { margin: 0; }
+.rt p { font-size: 15px; line-height: normal; }
+.rt h2 { font-size: 16px; font-weight: 700; line-height: normal; }
+.rt a { color: inherit; }
+.rt [style*="underline"] a, .rt a[href^="mailto"] { text-decoration: inherit; }
+
+/* ---------- Contact ---------- */
+
+.email-btn {
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  font-weight: 300;
+  color: #fff;
+  background: var(--field);
+  transition: background .2s;
+}
+.email-btn:hover { background: #000; }
+
+.insta img { width: 17px; height: 17px; }
+
+/* ---------- Footer ---------- */
+
+.site-footer { height: 85px; position: relative; }
+
+.to-top {
+  position: absolute;
+  left: 50%; top: 27px;
+  width: 110px; height: 30px;
+  margin-left: -55px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent);
+}
+
+/* ---------- In-between widths: keep the desktop layout, scaled to fit ---------- */
+
+@media (max-width: 1019px) and (min-width: 760px) {
+  .canvas { zoom: var(--fit, 1); }
+}
+
+/* ---------- Narrow screens: menu button instead of the full menu ---------- */
+
+@media (max-width: 1049px) {
+  .site-header { height: auto; }
+  .site-header .inner { display: flex; align-items: center; justify-content: space-between; padding: 28px 16px 24px; }
+  .logo { position: static; font-size: 24px; line-height: 28px; }
+
+  .menu-toggle {
+    display: block;
+    width: 36px; height: 36px;
+    padding: 8px 6px;
+    background: none; border: 0; cursor: pointer;
+  }
+  .menu-toggle span { display: block; height: 2px; background: var(--ink); margin: 4px 0; }
+
+  .nav {
+    position: fixed; inset: 0;
+    top: 0; right: 0;
+    background: var(--bg);
+    padding: 90px 24px 40px;
+    overflow-y: auto;
+    display: none;
+  }
+  .nav.open { display: block; }
+  .nav > ul { flex-direction: column; align-items: center; gap: 18px; }
+  .nav > ul > li { width: auto !important; }
+  .nav > ul > li > a, .nav > ul > li > button { font-size: 20px; line-height: 26px; }
+  .submenu { position: static; display: block; padding: 8px 0 0; background: none; }
+  .submenu a { font-size: 16px; line-height: 30px; }
+  .nav .nav-close {
+    display: block;
+    position: absolute; top: 28px; right: 16px;
+    width: 36px; height: 36px;
+    background: none; border: 0; font-size: 30px; line-height: 1; cursor: pointer; color: var(--ink);
+  }
+}
+
+@media (min-width: 760px) and (max-width: 1049px) {
+  .site-header .inner { padding: 40px 20px 32px; }
+  .logo { font-size: 30px; line-height: 33px; }
+}
+
+/* ---------- Phones: stack everything in reading order ---------- */
+
+@media (max-width: 759px) {
+  .canvas {
+    width: auto;
+    height: auto !important;
+    padding: 0 16px;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .canvas > .el {
+    position: static;
+    width: auto !important;
+    height: auto !important;
+  }
+  .el.img img, .el.img video { height: auto; aspect-ratio: var(--ar); }
+  .el.embed { aspect-ratio: var(--ar); }
+  .el.m-hide { display: none; }
+  .rt .lead-blank { display: none; }
+  .rt p { text-align: left !important; }
+  .el.rt + .el.img, .el.img + .el.rt { margin-top: 4px; }
+  .el.email-btn { align-self: flex-start; width: 150px !important; height: 34px !important; margin: 6px 0; }
+}
+

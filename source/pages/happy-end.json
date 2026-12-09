@@ -1,0 +1,171 @@
+{
+  "path": "/happy-end",
+  "title": "Happy End | Ella Spector",
+  "mainH": 6014,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        92,
+        10,
+        796,
+        74
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-style:italic\">Happy End</span> |&nbsp;Solo show</p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-style:italic\">09 Space for art</span>, Netanya, Israel&nbsp;</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Curator- Maya Kashevitz&nbsp;</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">2014</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        92,
+        101,
+        796,
+        185
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\">The first solo exhibition of Spector at <span style=\"font-style:italic\">09 space for art</span> contain representations of artificial depictions of nature, inspired by romantic cinema. Nature in Spector's hands goes through a process of death and revival, and axes such as real and fabrication, eternal and ephemeral are being dealt in aesthetically high end.</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">The mimic practice of scenography suggests a hint to the artist background as a props designer- with her usage of set construction methods while deliberately exposing the hidden. </p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Spector positions one's private emotional memory against a collective memory, that is based on cinema, media and popular knowledge.'</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Maya Kashevitz, curator</p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><a href=\"https://www.ellaspector.com/_files/ugd/e3fae5_a371aec9014a4d689ecd6d8069fe2a73.pdf\" target=\"_blank\"><span style=\"text-decoration:underline\">PDF catalogue</span></a> (Hebrew)</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        297,
+        476,
+        688
+      ],
+      "id": "e3fae5_eddb2f2304b0494d8d1f94475995adf1~mv2_d_4560_6560_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        500,
+        297,
+        480,
+        688
+      ],
+      "id": "e3fae5_be287a6934674341a273d7b17712226a~mv2_d_1646_2371_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        190,
+        1009,
+        600,
+        600
+      ],
+      "id": "e3fae5_2e9cfee2ce5f4ffd90212f2147679d4d~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        1631,
+        981,
+        669
+      ],
+      "id": "e3fae5_253ec6f4ff80417ea522b744e1e852f6~mv2_d_5888_3930_s_4_2.jpg",
+      "crop": "crop/x_135,y_0,w_5753,h_3921",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        269,
+        2324,
+        441,
+        493
+      ],
+      "id": "e3fae5_a246244a4ef445aca089427291736aea~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        2838,
+        980,
+        630
+      ],
+      "id": "e3fae5_c5e665dca50e4dc5a80080c477342054~mv2_d_6952_4720_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        3490,
+        751,
+        502
+      ],
+      "id": "e3fae5_48b732cfa72747e4ad96713685e22003~mv2_d_7360_4912_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        115,
+        4010,
+        750,
+        500
+      ],
+      "id": "e3fae5_a4ecbda3bbc843aba33083c84fb27cd4~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        4535,
+        365,
+        401
+      ],
+      "id": "e3fae5_4254f8de90ef4f83973efc63d8fb940f~mv2.jpg",
+      "crop": "crop/x_0,y_0,w_667,h_733",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        380,
+        4535,
+        600,
+        400
+      ],
+      "id": "e3fae5_123886ec7c0f49f4a14df3df7e297cdc~mv2_d_7360_4912_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        4975,
+        981,
+        630
+      ],
+      "id": "e3fae5_4f21f64c61544398b174d685b1455144~mv2_d_7192_4768_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        248,
+        5651,
+        484,
+        363
+      ],
+      "id": "e3fae5_c4ba3bfa41634612a93e9e944f274ca1~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    }
+  ]
+}

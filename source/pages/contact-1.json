@@ -1,0 +1,48 @@
+{
+  "path": "/contact-1",
+  "title": "Contact | Ella Spector",
+  "mainH": 284,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        184,
+        0,
+        231,
+        114
+      ],
+      "html": "<h2 style=\"font-size:16px;line-height:22.4px;font-weight:700\">Contact</h2><p style=\"font-size:16px;line-height:24px\">&nbsp;</p><p style=\"font-size:16px;line-height:22.4px\"><a href=\"mailto:ella.spector@gmail.com\">ella.spector@gmail.com</a></p><p style=\"font-size:16px;line-height:22.4px\">+34 675706945</p><p style=\"font-size:16px;line-height:22.4px\">Barcelona, Spain</p>"
+    },
+    {
+      "t": "insta",
+      "r": [
+        184,
+        134,
+        17,
+        17
+      ],
+      "href": "https://www.instagram.com/woodplane.studio/"
+    },
+    {
+      "t": "emailbtn",
+      "r": [
+        184,
+        180,
+        150,
+        34
+      ],
+      "href": "mailto:ella.spector@gmail.com",
+      "text": "Send me an email"
+    },
+    {
+      "t": "text",
+      "r": [
+        184,
+        250,
+        796,
+        34
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">All photos in this website are by <a href=\"http://boazaha.com/\" target=\"_blank\"><span style=\"text-decoration:underline\">Boaz Aharonovitch</span></a>, <a href=\"http://damiendufresne.free.fr/\" target=\"_blank\"><span style=\"text-decoration:underline\">Damien Dufrense</span></a>, <a href=\"http://www.doreven-chen.com/\" target=\"_blank\"><span style=\"text-decoration:underline\">Dor Even-Chen</span></a>, <a href=\"https://www.facebook.com/hadar.raizman\" target=\"_blank\"><span style=\"text-decoration:underline\">Hadar Raizman-Greif</span></a>, &nbsp;<a href=\"https://www.facebook.com/liron.shua\" target=\"_blank\"><span style=\"text-decoration:underline\">Liron Shua</span></a>, <a href=\"http://www.nurit-agozi.com/\" target=\"_blank\"><span style=\"text-decoration:underline\">Nurit Agozi</span></a>&nbsp;and myself. &nbsp;</p>"
+    }
+  ]
+}

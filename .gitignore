@@ -1,0 +1,7 @@
+.DS_Store
+# Full-size originals from Wix (602 MB) - keep them, but not in Git or on the web host
+backup/
+
+# Local app settings
+.claude/
+tools/bin/

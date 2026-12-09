@@ -1,0 +1,181 @@
+{
+  "path": "/downright-lie-1",
+  "title": "Downright Lie | Ella Spector",
+  "mainH": 3518,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        184,
+        0,
+        796,
+        148
+      ],
+      "html": "<p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">A collaboration with artist and friend Dina Kornveits. Coming both from a background of work on&nbsp;shootings in the Art department, we treated the gallery space as our playground to revive our naturalistic fantasy. </p><p style=\"font-size:15px;line-height:normal;text-align:justify\">We created a 'set' for an imaginary scene out in the wild. </p><p style=\"font-size:15px;line-height:normal;text-align:justify\">In many aspects I recall this project as the starting point of my language, concepts and &nbsp;research.&nbsp;</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        184,
+        0,
+        304,
+        37
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-style:italic;font-weight:700\">Downright Lie</span><span style=\"font-weight:700\"> | Duo show</span></p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Mazeh 9, Tel Aviv 2012</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        210,
+        519,
+        326
+      ],
+      "id": "e3fae5_6b85fe9a03694dd6aa87daa5e1201d5a~mv2_d_5184_3456_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        532,
+        148,
+        448,
+        450
+      ],
+      "id": "e3fae5_76c67f12ae8344969077beb702d13c81~mv2_d_3000_2250_s_2.jpg",
+      "crop": "crop/x_0,y_0,w_2240,h_2250",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        626,
+        981,
+        654
+      ],
+      "id": "e3fae5_84c8b98736a344d0a01a2211618bf152~mv2_d_5184_3456_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        115,
+        1293,
+        751,
+        502
+      ],
+      "id": "e3fae5_fca75787e548469e9a18c208ccb5ae8f~mv2_d_5184_3456_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        319,
+        1832,
+        342,
+        20
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal\">Real&nbsp;animals visited the space, for a short while.&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        1,
+        1868,
+        491,
+        267
+      ],
+      "id": "e3fae5_4dc295c050f1429f90d966323942daae~mv2.png",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        502,
+        1868,
+        478,
+        267
+      ],
+      "id": "e3fae5_35fa58f0d5a1445c856493792138ff5f~mv2.png",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        1,
+        2145,
+        491,
+        275
+      ],
+      "id": "e3fae5_fd80868e0470473a8f2e64c65af79d17~mv2.png",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        501,
+        2145,
+        479,
+        275
+      ],
+      "id": "e3fae5_d7089fd45b824a6f9c7f5650d89a1bf9~mv2.png",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        1,
+        2438,
+        491,
+        269
+      ],
+      "id": "e3fae5_33339526eade454a8b94139663f9cd69~mv2.png",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        502,
+        2438,
+        478,
+        269
+      ],
+      "id": "e3fae5_a51051d40155419190ec35dd11721397~mv2.png",
+      "crop": "crop/x_0,y_11,w_1280,h_702",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        191,
+        2743,
+        600,
+        337
+      ],
+      "id": "e3fae5_0b296cbcec6747928b94ea07937f5455~mv2.png",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        116,
+        3102,
+        750,
+        416
+      ],
+      "id": "e3fae5_1c2950f660bb410b82df684c6c345370~mv2.png",
+      "crop": "crop/x_0,y_17,w_1280,h_702",
+      "alt": ""
+    }
+  ]
+}

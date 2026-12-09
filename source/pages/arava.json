@@ -1,0 +1,65 @@
+{
+  "path": "/arava",
+  "title": "Arava | Ella Spector",
+  "mainH": 2514,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        184,
+        0,
+        796,
+        111
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\">A scholarship for a one week of creating a Land Art project, at the Arava desert of Israel.</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">During the week each one of the group developed his own desert project. I was working with dry soil cracks, in which I gently took away to the studio and painted on, keeping their natural puzzle structure. Later I brought them back to their original spot in nature, and left it there.</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">November 2014</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        117,
+        979,
+        586
+      ],
+      "id": "e3fae5_e156865dcad34b279628f09fbfdb5ddf~mv2_d_2592_1936_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        729,
+        980,
+        522
+      ],
+      "id": "e3fae5_ce0ad54327134c1eaaf5282d9a281d4d~mv2_d_3168_2112_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        115,
+        1283,
+        751,
+        400
+      ],
+      "id": "e3fae5_313af8563c224043bafbcdac1ac3ad9f~mv2_d_3168_2112_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        1711,
+        751,
+        803
+      ],
+      "id": "e3fae5_893c12bcdcd74e1bb27d901c8a6c2f3d~mv2_d_1936_2592_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    }
+  ]
+}

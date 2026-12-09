@@ -1,0 +1,191 @@
+{
+  "path": "/offscreen",
+  "title": "Offscreen | Ella Spector",
+  "mainH": 4681,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        185,
+        0,
+        310,
+        93
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal\"><span style=\"font-style:italic\">Offscreen&nbsp;</span>| Solo Show</p><p style=\"font-size:15px;line-height:normal\">Galil Gallery</p><p style=\"font-size:15px;line-height:normal\">Curator: Hagar Bril </p><p style=\"font-size:15px;line-height:normal\">Acre, Israel </p><p style=\"font-size:15px;line-height:normal\">2019</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        185,
+        136,
+        795,
+        93
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal\">‘Offscreen’ is a cinematic term that describes what is happening outside the frame. The show opens with a video, inspired by the Nature Film genre, showing us a mysterious&nbsp;interior of a cave. Later on we are exposed to the objects that this cave is made of, and confronted with both an illusion and its breakage.&nbsp;</p><p style=\"font-size:14px;line-height:19px\">&nbsp;</p><p style=\"font-size:15px;line-height:normal\"><a href=\"https://drive.google.com/open?id=1yxsWqI9aki9fyhGb9bfcUQkxXrdRv_Dk\" target=\"_blank\"><span style=\"text-decoration:underline\">PDF Catalogue (Hebrew\\English)</span></a></p>"
+    },
+    {
+      "t": "video",
+      "r": [
+        118,
+        283,
+        742,
+        449
+      ],
+      "src": "https://video.wixstatic.com/video/e3fae5_e6c3c24d80514f0a93ceac5beaa360a7/1080p/mp4/file.mp4"
+    },
+    {
+      "t": "img",
+      "r": [
+        -1,
+        773,
+        478,
+        295
+      ],
+      "id": "e3fae5_3ecfb7d82bc647f5a1d3810211650149~mv2.jpg",
+      "crop": "crop/x_80,y_0,w_740,h_461",
+      "alt": "banner.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        490,
+        772,
+        488,
+        297
+      ],
+      "id": "e3fae5_5eb344ef538f4dc5a694b2017ffbd906~mv2.png",
+      "crop": "",
+      "alt": "the cave_still_2.png"
+    },
+    {
+      "t": "img",
+      "r": [
+        -1,
+        1085,
+        476,
+        271
+      ],
+      "id": "e3fae5_98504aff0fcd42748d8c059eecb5de01~mv2.png",
+      "crop": "crop/x_12,y_0,w_1896,h_1072",
+      "alt": "cave_blue.png"
+    },
+    {
+      "t": "img",
+      "r": [
+        490,
+        1085,
+        488,
+        271
+      ],
+      "id": "e3fae5_85be850356554862a6e3f9bc33765477~mv2.png",
+      "crop": "",
+      "alt": "still_5.png"
+    },
+    {
+      "t": "text",
+      "r": [
+        -1,
+        1369,
+        310,
+        19
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal\"><span style=\"font-style:italic;font-weight:700\">The Cave</span><span style=\"font-weight:700\">, </span>video stills</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        1,
+        1449,
+        978,
+        669
+      ],
+      "id": "e3fae5_5ed422d10c3e4c09a8b3861e80baa848~mv2_d_6703_4469_s_4_2.jpg",
+      "crop": "",
+      "alt": "8B0A2447-HDR-1_done.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        197,
+        2140,
+        587,
+        390
+      ],
+      "id": "e3fae5_ec3938ab30f0456ba4d4983bc2fd63bb~mv2_d_6720_4480_s_4_2.jpg",
+      "crop": "",
+      "alt": "8B0A2379-1.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        2549,
+        475,
+        704
+      ],
+      "id": "e3fae5_bb6dc715c14d4ce4bf036ddfa7fbda53~mv2_d_4480_6720_s_4_2.jpg",
+      "crop": "",
+      "alt": "8B0A2341-1.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        506,
+        2549,
+        473,
+        704
+      ],
+      "id": "e3fae5_cc28ca9b328d44ada358d6f7c028e28f~mv2_d_4480_6720_s_4_2.jpg",
+      "crop": "",
+      "alt": "8B0A2396-1.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        1,
+        3282,
+        978,
+        587
+      ],
+      "id": "e3fae5_bb6786d240a344d694d47e6326dfc26f~mv2_d_6720_4480_s_4_2.jpg",
+      "crop": "",
+      "alt": "8B0A2320-1.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        3916,
+        487,
+        328
+      ],
+      "id": "e3fae5_efd5cf3d405e4c89b3d0ed1b2b2923e2~mv2_d_6720_4480_s_4_2.jpg",
+      "crop": "",
+      "alt": "8B0A2419-1.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        501,
+        3916,
+        480,
+        328
+      ],
+      "id": "e3fae5_64b62f227fad4a888db58794e64ab3f9~mv2_d_6720_4480_s_4_2.jpg",
+      "crop": "crop/x_0,y_92,w_6300,h_4309",
+      "alt": "8B0A2448-1.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        198,
+        4281,
+        600,
+        400
+      ],
+      "id": "e3fae5_4af94788bd974e4daae8e171d5451e5e~mv2_d_6308_4205_s_4_2.jpg",
+      "crop": "",
+      "alt": "8B0A2259-HDR-1.jpg"
+    }
+  ]
+}

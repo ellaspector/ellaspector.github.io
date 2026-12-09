@@ -1,0 +1,133 @@
+{
+  "path": "/a-story-behind-a-story",
+  "title": "A story behind a story | Ella Spector",
+  "mainH": 4580,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        92,
+        18,
+        796,
+        56
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-weight:700\">A story behind a story </span></p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Residency project at the&nbsp;<span style=\"font-style:italic\">Frise Kunstlerhaus,&nbsp;</span>Hamburg, July 2015. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        92,
+        103,
+        796,
+        167
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal\">Belit Sag and myself, sponsored by the Kulturbehörde of Hamburg,&nbsp; were invited to lead a workshop for gymnasium students during the month of July 2015. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </p><p style=\"font-size:15px;line-height:normal\">The results of 'A Story Behind a Story' were exhibited during July 2015 at the FRISE.</p><p style=\"font-size:15px;line-height:19px\">&nbsp;</p><p style=\"font-size:15px;line-height:normal\">‘Pictures of conflict have burned themselves upon our collective consciousness, ever since the invention of mass communication. Created with a device, these pictures withdraw from coherent cause and impact of situations by being misshaped in their frequency and legibility, making them seem available, only revealing abstractions.'</p><p style=\"font-size:15px;line-height:normal\"><a href=\"http://airblog.frise.de/?p=245\" target=\"_blank\"><span style=\"text-decoration:underline\">Press release</span></a> (English)</p><p style=\"font-size:15px;line-height:19px\">&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        356,
+        980,
+        638
+      ],
+      "id": "e3fae5_5ef39990d55e4c17a118ccfadf6686fe~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        1022,
+        751,
+        519
+      ],
+      "id": "e3fae5_3edb579828364bafa7b34dee8b84c2ed~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        115,
+        1562,
+        750,
+        526
+      ],
+      "id": "e3fae5_e071facbb2a54edf8a5565b68df15c6f~mv2_d_5560_3680_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        115,
+        2104,
+        750,
+        517
+      ],
+      "id": "e3fae5_f778796ae59a4e0686b141d31ca381b5~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        2644,
+        980,
+        533
+      ],
+      "id": "e3fae5_f789394916dc41fea1d6a9b7c466f242~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        115,
+        3201,
+        750,
+        419
+      ],
+      "src": "https://player.vimeo.com/video/133700732?autoplay=false&muted=false&loop=false&byline=false&portrait=false&title=false"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        3642,
+        386,
+        385
+      ],
+      "id": "e3fae5_3b70690d0cbb4dabb6112008986120db~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        400,
+        3642,
+        580,
+        385
+      ],
+      "id": "e3fae5_c387f0c7ce194e44b465213fa137ae44~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        266,
+        4056,
+        448,
+        524
+      ],
+      "id": "e3fae5_5c0bf2ce5b2a4898a758a6ad67a84493~mv2_d_2211_2592_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    }
+  ]
+}

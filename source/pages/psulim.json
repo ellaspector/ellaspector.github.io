@@ -1,0 +1,51 @@
+{
+  "path": "/psulim",
+  "title": "PSULIM | Ella Spector",
+  "mainH": 1283,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        92,
+        8,
+        796,
+        56
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-weight:700\">More than a rock</span></p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Group show, curated by Sharon Toval </p><p style=\"font-size:15px;line-height:normal;text-align:justify\">P8 Gallery, Tel Aviv 2016</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        92,
+        82,
+        796,
+        222
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal\">Psulim- Retouched internet based photo, 300x170 cm</p><p style=\"font-size:15px;line-height:19px\">&nbsp;</p><p style=\"font-size:15px;line-height:normal\">The large scale print is showing ISIS warriors in an act of destruction of an ancient artifact in Syria. </p><p style=\"font-size:15px;line-height:normal\">The powerful image made me think of destruction in terms of creation. The composition of the photo, puts the viewer in a position where, probably against his will, he is closing a circle with this group of people. &nbsp;Becoming one of them, joining a gala in the name of destruction. </p><p style=\"font-size:15px;line-height:19px\">&nbsp;</p><p style=\"font-size:15px;line-height:normal\"><span style=\"font-style:italic\">Psulim</span> in Hebrew, is a term used in a religious context, to point out of someone who can no longer be part of society. It also refers to the Hebrew word 'sculpt'.&nbsp; </p><p style=\"font-size:15px;line-height:19px\">&nbsp;</p><p style=\"font-size:15px;line-height:normal\"><a href=\"https://www.ellaspector.com/_files/ugd/e3fae5_2adbc63c20cf4f33adb7dfca2deed717.pdf\" target=\"_blank\"><span style=\"text-decoration:underline\">PDF Catalogue</span></a> (Hebrew)</p><p style=\"font-size:15px;line-height:19px\">&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        323,
+        980,
+        413
+      ],
+      "id": "e3fae5_28e8a5131db343c19e5d80c9f54cfb37~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        115,
+        782,
+        749,
+        501
+      ],
+      "id": "e3fae5_1a7f932f64384a21b08375bb11252095~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    }
+  ]
+}

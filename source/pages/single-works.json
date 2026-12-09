@@ -1,0 +1,731 @@
+{
+  "path": "/single-works",
+  "title": "Single Works | Ella Spector",
+  "mainH": 14761,
+  "items": [
+    {
+      "t": "img",
+      "r": [
+        0,
+        0,
+        980,
+        700
+      ],
+      "id": "e3fae5_cd2dafde90334c23b9f1f868d0d359ab~mv2_d_6193_4432_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        721,
+        980,
+        712
+      ],
+      "id": "e3fae5_9c21d88b03cc43e79bd2dca68ffdb104~mv2_d_6058_4402_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        1467,
+        523,
+        512
+      ],
+      "id": "e3fae5_4e992132989a4a618d874f5ed5a7f268~mv2_d_3120_3056_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        536,
+        1546,
+        444,
+        333
+      ],
+      "id": "e3fae5_0f5ba1219a824a068cf75337e4702a30~mv2_d_2592_1944_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        1996,
+        981,
+        654
+      ],
+      "id": "e3fae5_36d7abc808f7448195b678d05eb41101~mv2_d_4320_2864_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        2670,
+        618,
+        349
+      ],
+      "id": "e3fae5_d02fa841ff7f446895b1c1dc4cda4235~mv2_d_4160_2340_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        632,
+        2670,
+        348,
+        351
+      ],
+      "id": "e3fae5_51b22e9747c744ffbf522c1321523b7a~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        632,
+        3028,
+        302,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Uganda bar, Tel Aviv</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        3063,
+        751,
+        528
+      ],
+      "id": "e3fae5_ec07263fbf444c79943026396220a6fd~mv2_d_6061_4253_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        1,
+        3613,
+        979,
+        375
+      ],
+      "id": "e3fae5_ef5d8431ca204043b167130a3dd2f839~mv2_d_3321_1262_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        3648,
+        352,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Black Box | Artworks on billboards, Jerusalem 09/2016&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        4023,
+        375,
+        382
+      ],
+      "id": "e3fae5_e5305f5dd47340aa91a707ffee8461bc~mv2.jpg",
+      "crop": "crop/x_398,y_113,w_765,h_782",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        379,
+        4022,
+        600,
+        383
+      ],
+      "id": "e3fae5_e83bb878f3de43fbbed8ca0e1ca08d4e~mv2.jpg",
+      "crop": "crop/x_0,y_41,w_1440,h_919",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        4405,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Jerusalem, 2016</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        4440,
+        751,
+        470
+      ],
+      "id": "e3fae5_9c2f2d60c13b438382951f47f10de7dd~mv2.jpg",
+      "crop": "crop/x_6,y_0,w_1179,h_737",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        114,
+        4910,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Art Fair Fresh Paint #8, 2016&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        4939,
+        524,
+        370
+      ],
+      "id": "e3fae5_2bfef4ea22b14789aaf1cd376b6e0645~mv2_d_4160_2340_s_2.jpg",
+      "crop": "crop/x_839,y_0,w_3321,h_2333",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        533,
+        4939,
+        447,
+        370
+      ],
+      "id": "e3fae5_f7e495c7cf0f4c0f9f3d2f963abbf8d9~mv2_d_2340_4160_s_2.jpg",
+      "crop": "crop/x_5,y_872,w_2330,h_1925",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        5309,
+        567,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Fabrica de Arte Cubano&nbsp;, Havana Cuba 2016</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        5343,
+        555,
+        417
+      ],
+      "id": "e3fae5_03ee935785d648bb97a7e7ad012498f5~mv2_d_1920_1280_s_2.jpg",
+      "crop": "crop/x_181,y_33,w_1544,h_1160",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        565,
+        5343,
+        415,
+        415
+      ],
+      "id": "e3fae5_f67c1d25b62e41f2b70cba45ea2233c6~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        5796,
+        438,
+        327
+      ],
+      "id": "e3fae5_3aae2d9c5bf14a15a619f48ed017e8d1~mv2_d_4896_3264_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        449,
+        5796,
+        531,
+        327
+      ],
+      "src": "https://player.vimeo.com/video/224106483?autoplay=false&muted=false&loop=false&byline=false&portrait=false&title=false"
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        6127,
+        980,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Night wonders, a tribute to <span style=\"font-style:italic\">2OO1 Space Odyssey</span> by Stanley Kubrick, Tel Aviv Cinematheque 2017&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        6152,
+        531,
+        368
+      ],
+      "id": "e3fae5_6f141f9ac2d5417a806a7ec348aa5cf7~mv2_d_4896_3264_s_4_2.jpg",
+      "crop": "crop/x_563,y_131,w_4333,h_3003",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        542,
+        6209,
+        438,
+        253
+      ],
+      "src": "https://player.vimeo.com/video/224171033?autoplay=false&muted=false&loop=false&byline=false&portrait=false&title=false"
+    },
+    {
+      "t": "img",
+      "r": [
+        145,
+        6552,
+        350,
+        461
+      ],
+      "id": "e3fae5_9f08f07e933e48b887012feaa6b6f6e8~mv2_d_1216_1944_s_2.jpg",
+      "crop": "crop/x_13,y_13,w_1182,h_1931",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        508,
+        6552,
+        324,
+        461
+      ],
+      "id": "e3fae5_baa7db72cca04eb8a66ad625c557cf58~mv2_d_1748_2480_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        -1,
+        7028,
+        980,
+        687
+      ],
+      "id": "e3fae5_02dd19766e2e432bb783e566e2cf0297~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        7715,
+        814,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">Bare, 2012</span></p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        7744,
+        429,
+        400
+      ],
+      "id": "e3fae5_9c544b0030484ed3b987fc49b684f934~mv2.jpg",
+      "crop": "crop/x_80,y_50,w_1155,h_1070",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        8144,
+        429,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">Colder</span>, part of BFA thesis show '<span style=\"font-style:italic\">Study Case', Jerusalem 2009</span></p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        447,
+        7743,
+        532,
+        398
+      ],
+      "id": "e3fae5_750684c31e634e6cbccee2575d59ac5a~mv2_d_2592_1936_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        447,
+        8144,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">carved wax and wood&nbsp;2014</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        -1,
+        8168,
+        380,
+        508
+      ],
+      "id": "e3fae5_aca3cf8acbb7468eaa83b5ed5c824df9~mv2_d_1936_2592_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        391,
+        8251,
+        587,
+        341
+      ],
+      "src": "https://player.vimeo.com/video/84593529?autoplay=false&muted=false&loop=true&byline=false&portrait=false&title=false"
+    },
+    {
+      "t": "text",
+      "r": [
+        392,
+        8595,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Petach Tikva Museum of Art, 2014</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        -1,
+        8700,
+        581,
+        390
+      ],
+      "id": "e3fae5_ac2ca5e514154f5fbc6f445f1e61855a~mv2.gif",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        591,
+        8700,
+        388,
+        390
+      ],
+      "id": "e3fae5_6ea357943bc147138a44f4329e24e273~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        392,
+        9482,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Petach Tikva Museum, 2014</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        -1,
+        9102,
+        981,
+        420
+      ],
+      "id": "e3fae5_d361ac99943c4243b07f0374b968dabd~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        9553,
+        384,
+        518
+      ],
+      "id": "e3fae5_8df2b6e5cdf849218a88515b3d7731c2~mv2_d_1936_2592_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        405,
+        9553,
+        575,
+        518
+      ],
+      "id": "e3fae5_9fa72e2de3714d279a658e000ec3c0ae~mv2_d_4416_3312_s_4_2.jpg",
+      "crop": "crop/x_52,y_29,w_3636,h_3246",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        10093,
+        750,
+        542
+      ],
+      "id": "e3fae5_54cf7805bfc144e18c24b58c81709ec2~mv2_d_4854_3456_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        10655,
+        457,
+        456
+      ],
+      "id": "e3fae5_9885434114ce4139bad6cc2a8163c3a6~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        473,
+        10653,
+        506,
+        456
+      ],
+      "id": "e3fae5_1cf8ed716848408fa57610da24d5ddcb~mv2.gif",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        11132,
+        590,
+        385
+      ],
+      "id": "e3fae5_60663f930d504a328c02b5ad5da33531~mv2_d_11812_7678_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        595,
+        11132,
+        382,
+        384
+      ],
+      "id": "e3fae5_e431e89b21724110a785032559d50180~mv2_d_1440_1440_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        11546,
+        536,
+        340
+      ],
+      "id": "e3fae5_cc668babbfce4c4eb25d0bacc17a96fb~mv2_d_3450_2196_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        546,
+        11546,
+        432,
+        324
+      ],
+      "id": "e3fae5_652c2b6511ea4a58843cc65c8a145b16~mv2_d_4416_3312_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        546,
+        11872,
+        271,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Berlin, 2014</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        -1,
+        11901,
+        980,
+        493
+      ],
+      "id": "e3fae5_f4069bad133a801844f6cdb083d1b4d4.jpg",
+      "crop": "crop/x_27,y_109,w_968,h_487",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        12395,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">screen Saver, vinyl film&nbsp;layers on Formica, 2008</span></p>"
+    },
+    {
+      "t": "iframe",
+      "r": [
+        0,
+        12437,
+        515,
+        298
+      ],
+      "src": "https://www.youtube.com/embed/UGQzbNREPxk?wmode=transparent&autoplay=1&mute=1&theme=dark&controls=1&autohide=0&loop=1&showinfo=0&rel=0&enablejsapi=0&playlist=UGQzbNREPxk"
+    },
+    {
+      "t": "img",
+      "r": [
+        520,
+        12398,
+        459,
+        370
+      ],
+      "id": "e3fae5_18cff558ebf3453fb27d3db0455e2305~mv2_d_2592_1936_s_2.jpg",
+      "crop": "crop/x_4,y_0,w_2398,h_1936",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        521,
+        12768,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">RGB, digital print over acrylic board 2015</span></p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        12887,
+        533,
+        225
+      ],
+      "id": "e3fae5_0f340add7e224254beac8d39eebfa9c1~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        540,
+        12818,
+        439,
+        363
+      ],
+      "id": "e3fae5_377c5e9394294dc79542d2e372305278~mv2_d_3543_2126_s_2.gif",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        175,
+        13196,
+        629,
+        441
+      ],
+      "id": "e3fae5_98d70e952e574abcac7207d248e2ecf8~mv2_d_2764_1936_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        175,
+        13649,
+        520,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">It was almost&nbsp;touching</span>, a projection over canvas, subwoofer and LED lights, 2008</p>"
+    },
+    {
+      "t": "iframe",
+      "r": [
+        0,
+        13773,
+        521,
+        299
+      ],
+      "src": "https://www.youtube.com/embed/79QmAALKV_U?wmode=transparent&autoplay=1&mute=1&theme=dark&controls=1&autohide=0&loop=1&showinfo=0&rel=0&enablejsapi=0&playlist=79QmAALKV_U"
+    },
+    {
+      "t": "text",
+      "r": [
+        -1,
+        14080,
+        520,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">Lushes</span>, round mirrors, subwoofers and artificial hair, BAAD Reservoir 2013</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        540,
+        13686,
+        439,
+        473
+      ],
+      "id": "e3fae5_3e605ea3d7c245b3ae04545e87153248~mv2_d_1936_2592_s_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        -1,
+        14182,
+        981,
+        579
+      ],
+      "src": "https://player.vimeo.com/video/114904834?autoplay=false&muted=false&loop=true&byline=false&portrait=false&title=false"
+    }
+  ]
+}

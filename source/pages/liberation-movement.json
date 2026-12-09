@@ -1,0 +1,97 @@
+{
+  "path": "/liberation-movement",
+  "title": "Liberation Movement | Ella Spector",
+  "mainH": 3182,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        184,
+        0,
+        796,
+        74
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-weight:700\">Zoom 2016 | Young Israeli artists</span></p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Curators: Ghila Limon and Tal Bechler</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Anna Ticho House, The Israel Museum</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Jerusalem 2016</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        184,
+        86,
+        751,
+        278
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\">The Zoom project was created in order to provide a platform for young artists producing contemporary Israeli art to express their talent and to assist them in their professional development. The participating artists in Zoom 2016 are a select group of graduates from a wide range of art schools from all over Israel, who have completed their BFA or MFA degrees during the years 2014-2015.&nbsp;</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-style:italic;font-weight:700\">Liberation Movement</span><span style=\"font-weight:700\">- mixed media</span></p><p style=\"font-size:15px;line-height:normal;text-align:justify\">The sculpture is a merger of thoughts in the current political stage. It seeks, through manipulated images and symbols, to decipher the relation between liberty, democracy and violence by those who are left out of the circle of the privileged. It is also about despair, about the giving up on responsibility for liberty and equality.</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">And finally, it offers a link between an icon, and the actual existence we live in.</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><a href=\"http://www.zoom2016.org.il/\" target=\"_blank\"><span style=\"text-decoration:underline\">http://www.zoom2016.org.il/</span></a></p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><a href=\"http://www.zoom2016.org.il/ella-spector\" target=\"_blank\"><span style=\"text-decoration:underline\">http://www.zoom2016.org.il/ella-spector</span></a></p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><a href=\"https://www.ellaspector.com/_files/ugd/e3fae5_210bf408de874bb3b9b30f558c7a6e5d.pdf\" target=\"_blank\"><span style=\"text-decoration:underline\">PDF catalogue (partial)</span></a></p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        397,
+        980,
+        374
+      ],
+      "id": "e3fae5_0f340add7e224254beac8d39eebfa9c1~mv2.jpg",
+      "crop": "",
+      "alt": "13738069_10153809296833526_21892459412589583_o.jpg"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        833,
+        980,
+        617
+      ],
+      "id": "e3fae5_251a9510f8904903ada9ce856c071317~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        1479,
+        980,
+        651
+      ],
+      "id": "e3fae5_8e489ff77c5648f9bb0dda2171a936cf~mv2_d_4288_2848_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        2160,
+        980,
+        602
+      ],
+      "id": "e3fae5_698db50614214f44a511444fd91885b0~mv2_d_4288_2848_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        2940,
+        320,
+        20
+      ],
+      "html": "<p style=\"font-size:16px;line-height:normal\"><a href=\"https://www.facebook.com/media/set/?set=a.10153636583448526&amp;type=3\" target=\"_blank\">Press <span style=\"background-color:#ffe57f\">here</span> to see the making of this project.</a></p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        380,
+        2782,
+        600,
+        400
+      ],
+      "id": "e3fae5_df85d171ad144933b81d8401f8c4e250~mv2_d_4896_3264_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "path": "/fire-talk-with-me",
+  "title": "Fire talk with me | Ella Spector",
+  "mainH": 3305,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        184,
+        0,
+        796,
+        167
+      ],
+      "html": "<p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-style:italic\">Fire talk with me </span>is<span style=\"font-style:italic\"> </span>an installation that contained pretty much all of my studio belongings during that time. Materials, past and current works mid stage sketches, models and more, were brought into the gallery space, and were lighted up by a projection of a burn. The installation could have been interpreted as an act of letting go of it all, or on the other hand, as I thought of it, the fire as the element that actuate the objects. The source of creation. The soul of the studio.</p><p style=\"font-size:14px;line-height:19px;text-align:justify\">&nbsp;</p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><a href=\"http://www.erev-rav.com/archives/36982\" target=\"_blank\"><span style=\"text-decoration:underline\">Review of </span><span style=\"font-style:italic;text-decoration:underline\">4 Rooms</span><span style=\"text-decoration:underline\"> by Yonatan H. Mishal</span></a> (Hebrew)</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        184,
+        0,
+        796,
+        37
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\">4 mini solo shows</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">Gabirol space for art, Tel Aviv 2015</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        122,
+        186,
+        750,
+        463
+      ],
+      "id": "e3fae5_498f09dd465c405cb49439b7b1be2aea~mv2.gif",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        669,
+        981,
+        791
+      ],
+      "id": "e3fae5_9e88c46771a1467b85f1c83413cffc63~mv2_d_3648_2432_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        1483,
+        751,
+        730
+      ],
+      "id": "e3fae5_2b9fa503331548e7afa47ce4ac80db48~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        115,
+        2230,
+        750,
+        494
+      ],
+      "src": "https://player.vimeo.com/video/127345405?autoplay=true&muted=true&loop=true&byline=false&portrait=false&title=false"
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        2742,
+        750,
+        563
+      ],
+      "id": "e3fae5_07e66ad0826b4c768c11f7f142b24890~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    }
+  ]
+}

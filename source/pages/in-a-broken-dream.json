@@ -1,0 +1,171 @@
+{
+  "path": "/in-a-broken-dream",
+  "title": "In a broken dream | Ella Spector",
+  "mainH": 4997,
+  "items": [
+    {
+      "t": "text",
+      "r": [
+        93,
+        17,
+        795,
+        37
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal\"><span style=\"font-style:italic\">In a broken dream</span> | MFA thesis show,&nbsp;2015</p><p style=\"font-size:15px;line-height:normal\">Bezalel academy&nbsp;</p>"
+    },
+    {
+      "t": "text",
+      "r": [
+        93,
+        83,
+        795,
+        222
+      ],
+      "html": "<p style=\"font-size:15px;line-height:normal;text-align:justify\">Driven by thoughts of emotional cinematic representations, my interest in Universal studios started from an attraction to the word itself. I found myself repeatedly watching the studio's intro, how it burst into the screen from behind earth, surrounding it, until finally stabilising in front of us the viewers.&nbsp; Looking over and over this action, that graphically and conceptually evolved so much since the early days of the company, made me somehow uncomfortably feel that the logo is spinning around me. Gazing out of my studio window, I imagined it crossing my skyline, in its reversed side.</p><p style=\"font-size:15px;line-height:normal;text-align:justify\">I paused it right on the moment that it reveals itself, to realise I’m left with the letter U. It immediately represented for me the idea of the other, of ‘YOU’, the projection of ourselves on others. Which is also the theme of the piece&nbsp;<span style=\"font-style:italic\">Take Two</span>- a kissing scene from Hitchcock’s <span style=\"font-style:italic\">Vertigo</span>, in which I separated the charachters from one another, and rejoin them by the usage of two projectors.</p><p style=\"font-size:15px;line-height:normal;text-align:justify\"><span style=\"font-style:italic\">'In a broken dream'</span> is enchanted by the magic images are, and full of admiration to cinema. In the same time it questions our subjective existential experience throughout cinematic filters that generates our thinking methods.</p><p style=\"font-size:15px;line-height:19px;text-align:justify\">&nbsp;</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        320,
+        979,
+        636
+      ],
+      "id": "e3fae5_4b2591eef920411bb197c3933328ca4e~mv2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        122,
+        990,
+        749,
+        417
+      ],
+      "src": "https://player.vimeo.com/video/130517979?autoplay=false&muted=false&loop=true&byline=false&portrait=false&title=false"
+    },
+    {
+      "t": "text",
+      "r": [
+        122,
+        1524,
+        409,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\">Part of the research for <span style=\"font-style:italic\">In a broken dream</span> project</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        1,
+        1444,
+        979,
+        609
+      ],
+      "id": "e3fae5_45cc7e7863684570bb06959c0baddf92~mv2_d_6878_4270_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        1987,
+        474,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">P.O.V&nbsp;</span></p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        116,
+        2090,
+        748,
+        497
+      ],
+      "id": "e3fae5_6016124305c046f7bc359c5b27986dcb~mv2_d_5520_3660_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "iframe",
+      "r": [
+        116,
+        2615,
+        749,
+        479
+      ],
+      "src": "https://player.vimeo.com/video/134710026?autoplay=true&muted=true&loop=true&byline=false&portrait=false&title=false"
+    },
+    {
+      "t": "text",
+      "r": [
+        116,
+        3211,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">Take Two</span>, documentation of the work in action</p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        0,
+        3532,
+        450,
+        300
+      ],
+      "id": "e3fae5_4b4358f9e0a1476c9b8237a1014aa03f~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        460,
+        3134,
+        519,
+        698
+      ],
+      "id": "e3fae5_9b38f38f61a6417a94251784c20a6a97~mv2_d_3744_5616_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "text",
+      "r": [
+        0,
+        3771,
+        304,
+        17
+      ],
+      "html": "<p style=\"font-size:14px;line-height:normal\"><span style=\"font-style:italic\">YOU</span></p>"
+    },
+    {
+      "t": "img",
+      "r": [
+        114,
+        3870,
+        750,
+        543
+      ],
+      "id": "e3fae5_b6d8f023c5064a1d960ff8354596f0c3~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    },
+    {
+      "t": "img",
+      "r": [
+        115,
+        4437,
+        750,
+        560
+      ],
+      "id": "e3fae5_176ae3c7258a4fbdb9c69e541624ddeb~mv2_d_5616_3744_s_4_2.jpg",
+      "crop": "",
+      "alt": ""
+    }
+  ]
+}
